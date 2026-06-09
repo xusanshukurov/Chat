@@ -1,6 +1,6 @@
 'use client'
 
-import React from 'react'
+import React, { useState } from 'react'
 import { Search, PanelRightClose, PanelRightOpen, MoreHorizontal } from 'lucide-react'
 import { Chat } from './ChatList'
 
@@ -17,6 +17,9 @@ const Header = ({
   setShowInfo,
   getStatusDisplay,
 }: HeaderProps) => {
+
+
+
   return (
     <header className='h-16 border-b border-[var(--border)] flex items-center justify-between px-6 bg-[var(--surface-bg)]/95 dark:bg-[var(--surface-bg)]/50 backdrop-blur-xl shrink-0'>
       <div className='flex flex-col'>
@@ -32,7 +35,7 @@ const Header = ({
         </p>
       </div>
       <div className='flex items-center gap-6 text-[var(--text-muted)]'>
-        <Search size={18} className='cursor-pointer hover:text-[var(--text-main)]' />
+        <input type="text" name="" id="" className='border border-gray-300 rounded-[7px] py-[1px] px-[5px]' placeholder='Search messages'/>
         <button
           onClick={() => setShowInfo(!showInfo)}
           className={`transition-colors ${
